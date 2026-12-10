@@ -19,4 +19,4 @@ Your Mac's windows then appear on the device. Open one to stream it.
 
 ## Privacy
 
-See [PRIVACY.md](PRIVACY.md).
+See the [Sidecast privacy policy](https://sidecast-privacy.vercel.app/privacy.html).
