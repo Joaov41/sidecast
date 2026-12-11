@@ -6,7 +6,7 @@ This repository hosts the Mac menu-bar app. The iPhone and iPad app is in TestFl
 
 ## Download
 
-**[Sidecast 0.1.4 for Mac](https://github.com/Joaov41/sidecast/releases/download/v0.1.4/Sidecast-0.1.4-mac.zip)**: requires macOS 14 (Sonoma) or later. Signed with Developer ID and notarized by Apple.
+**[Sidecast 0.1.5 for Mac](https://github.com/Joaov41/sidecast/releases/download/v0.1.5/Sidecast-0.1.5-mac.zip)**: requires macOS 14 (Sonoma) or later, on Apple Silicon or Intel. Signed with Developer ID and notarized by Apple.
 
 ## Set up
 
